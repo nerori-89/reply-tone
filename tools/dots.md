@@ -19,7 +19,7 @@ Dots は ChatGPT の中で動き続けるエージェント。自分の dot に�
 
 パソコンをつながない場合（1 ファイル版を使う）：
 
-1. dot のチャットに [prompt/reply-tone.md](../prompt/reply-tone.md) の中身を貼り、「返信文を作るときの手順として覚えて」と頼む。
+1. dot のチャットに [prompt/reply-tone.md](../prompt/reply-tone.md) の中身を貼り、「人に送る文を作るときの手順として覚えて」と頼む。
 2. 続けて `snippets/remember.txt` の文を送る。
 3. 自分の文体の見本と、よく返信する相手のことをチャットで伝える。
 

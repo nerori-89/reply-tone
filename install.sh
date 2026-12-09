@@ -89,7 +89,7 @@ add_rule() { # $1 = 表示名, $2 = 指示ファイル
     echo "$name の指示には既に入っています: $file"
     return 0
   fi
-  if confirm "$file に「返信のたびに reply-tone を使う」の一節を足しますか？"; then
+  if confirm "$file に「人に送る文を書くたびに reply-tone を使う」の一節を足しますか？"; then
     run mkdir -p "$(dirname "$file")"
     if [ "$dry" = 1 ]; then
       echo "  （予定）$file の末尾に snippets/always-on.md を足す"
