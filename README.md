@@ -10,17 +10,22 @@ LINE、LINE WORKS、Chatwork、Slack、Messenger、Gmail などの返信に使�
 
 「取引先への返信を書いて」と頼むと、AI は次の順で動きます。
 
-1. 相手のメモを読む（関係、ふだんの丁寧さ、送る前に確認が要るか）
-2. 直近のやり取りを読む（相手の文の長さ、敬語、絵文字、今の空気）
+1. 相手のメモを読む（関係、呼び方、ふだんの丁寧さ、送る前に確認が要るか）
+2. 直近のやり取りを読む（相手の文の長さ、改行の密度、敬語、絵文字、今の空気）
 3. 丁寧さを 5 段階で決める（メモの段を出発点に、流れに合わせて上下 1 段まで）
-4. あなたが実際に送った文の見本に寄せ、ツールの作法に合わせて書く
+4. あなたが実際に送った文の見本に寄せ、ツールの作法に合わせて書く。改行の仕方と相手の呼び方もここで揃える
 5. 下書きとして見せる。お金・謝罪・断り・初めての約束などは必ずここで止める
 6. あなたが直した点を相手のメモに足し、次に生かす
+
+改行と呼び方は、次の順で決まります。
+
+- **改行**：`style.md` の見本と「改行の癖」→ 無ければ `channels.md` のツールごとの既定（メールは段落ごとに空行、LINE は 1〜2 文で改行、など）。そのうえで、相手がびっしり書く人か 1 行ずつ分ける人かに寄せます。
+- **相手の呼び方**：相手メモの「呼び方」→ 相手が名乗った形や、同じスレッドで使われている呼び方 → 無ければ既定（社外へのメールは「会社名＋姓＋様」、チャットは「姓＋さん」）。下の名前やあだ名は、メモか相手からの明らかな合図が無い限り使いません。
 
 返ってくる下書きはこの形です。
 
 ```
-【相手】山田さん（取引先・丁寧さ4）／Chatwork
+【相手】山田さん（取引先・丁寧さ4）／Chatwork／呼び方「山田さん」
 【読んだ空気】納期の確認。少し急いでいる
 【下書き】
 （そのまま貼れる本文）
@@ -32,9 +37,9 @@ LINE、LINE WORKS、Chatwork、Slack、Messenger、Gmail などの返信に使�
 | 場所 | 中身 |
 |---|---|
 | [skills/reply-tone/SKILL.md](skills/reply-tone/SKILL.md) | 手順の本体（Agent Skills 形式） |
-| [skills/reply-tone/style.md](skills/reply-tone/style.md) | あなたの文体の見本。空欄なので自分で埋める |
-| [skills/reply-tone/channels.md](skills/reply-tone/channels.md) | ツールごとの作法と、送信までしてよいかの表 |
-| [skills/reply-tone/contact-template.md](skills/reply-tone/contact-template.md) | 相手メモのひな形 |
+| [skills/reply-tone/style.md](skills/reply-tone/style.md) | あなたの文体の見本、改行の癖、名乗り方。空欄なので自分で埋める |
+| [skills/reply-tone/channels.md](skills/reply-tone/channels.md) | ツールごとの作法（形、長さ、改行の既定）と、送信までしてよいかの表 |
+| [skills/reply-tone/contact-template.md](skills/reply-tone/contact-template.md) | 相手メモのひな形（関係、呼び方と敬称、丁寧さなど） |
 | [snippets/](snippets/) | 毎回読まれる指示に入れる 1〜3 行の文 |
 | [prompt/reply-tone.md](prompt/reply-tone.md) | 1 ファイル版。スキルの仕組みが無いツールに貼る |
 | [tools/](tools/) | ツールごとの入れ方 |
@@ -52,11 +57,12 @@ cd reply-tone
 - `--with-rule` を付けると、`~/.claude/CLAUDE.md` と `~/.codex/AGENTS.md` の末尾に「返信のたびに reply-tone を使う」の一節を足します。
 - 既にあるファイルを書き換える前と、指示ファイルに足す前に、必ず確認が出ます。
 - `style.md`、`channels.md`、`contacts/`（相手メモ）は、既にあれば触りません。入れ直してもあなたが書いた内容は残ります。
+- そのため、前の版から入れ直しても、新しく増えた欄（`style.md` の「改行の癖」「名乗り方」、`channels.md` の「改行」の列）は自分のファイルには入りません。リポジトリの `skills/reply-tone/` から、その部分を自分のファイルに写してください。
 - 何が起きるかだけ見たいときは `./install.sh --dry-run`。
 
 入れたあとにやること：
 
-1. `style.md` に、自分が実際に送った文を相手の種類ごとに 2〜3 通ずつ貼る。名前や会社名は伏せる。
+1. `style.md` に、自分が実際に送った文を相手の種類ごとに 2〜3 通ずつ貼る。改行は送ったときのまま貼り、名前や会社名は伏せる。「改行の癖」と「名乗り方」の欄も分かる範囲で埋める。
 2. よく返信する相手を 3 人選び、`contact-template.md` を写してメモを作る。
 
 ほかのツールは下の表の「入れ方」から。
