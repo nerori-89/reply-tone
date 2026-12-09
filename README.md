@@ -48,7 +48,7 @@ LINE、LINE WORKS、Chatwork、Slack、Messenger、Gmail などの返信に使�
 ## 入れ方（Claude Code・Codex）
 
 ```bash
-git clone https://github.com/daigon89/reply-tone.git
+git clone https://github.com/nerori-89/reply-tone.git
 cd reply-tone
 ./install.sh --with-rule
 ```

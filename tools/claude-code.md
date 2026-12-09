@@ -12,7 +12,7 @@
 1. このリポジトリを手元に置く。
 
    ```bash
-   git clone https://github.com/daigon89/reply-tone.git
+   git clone https://github.com/nerori-89/reply-tone.git
    cd reply-tone
    ```
 

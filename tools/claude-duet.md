@@ -14,7 +14,7 @@ Claude Duet は、人に連絡するように頼める Claude のアプリ。Cla
 1. スキルのフォルダを ZIP にする。ZIP のいちばん上がフォルダになるようにする。
 
    ```bash
-   git clone https://github.com/daigon89/reply-tone.git
+   git clone https://github.com/nerori-89/reply-tone.git
    cd reply-tone/skills
    zip -r reply-tone.zip reply-tone
    ```

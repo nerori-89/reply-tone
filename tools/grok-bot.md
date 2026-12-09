@@ -14,7 +14,7 @@ Grok Bot は、クラウドのパソコンの上で動く bot とチャットで
 1. Bot とのチャットで、スキルとして保存するよう頼む。
 
    ```
-   https://github.com/daigon89/reply-tone の prompt/reply-tone.md を読んで、
+   https://github.com/nerori-89/reply-tone の prompt/reply-tone.md を読んで、
    その内容を「reply-tone」という名前のスキルとして保存してください。
    説明文は「返信文、返事、下書きを作るときは必ず使う。相手との関係とトークの温度感を読み、私の文体に口調を合わせる」にしてください。
    ```

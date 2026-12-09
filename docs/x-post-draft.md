@@ -15,7 +15,7 @@ AI に返信を書かせると、誰に対しても同じ丁寧語になる問�
 ・まず下書き。勝手に送らない
 
 Claude Code と Codex で動作を確認しています。
-https://github.com/daigon89/reply-tone
+https://github.com/nerori-89/reply-tone
 ```
 
 ## 案 2（スレッド）
@@ -26,7 +26,7 @@ https://github.com/daigon89/reply-tone
 AI に LINE や Chatwork の返信を任せたら、取引先にも友人にも同じ口調で返してきた。
 
 そこで「相手との関係」と「トークの温度感」を読んでから書く手順を、スキルにまとめて公開しました。
-https://github.com/daigon89/reply-tone
+https://github.com/nerori-89/reply-tone
 ```
 
 2 通目
